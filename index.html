@@ -1,0 +1,41 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Web Simple</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="titulo-principal">Bienvenido a mi página</h1>
+    <nav>
+      <a href="#info">Ir a Información</a>
+    </nav>
+  </header>
+
+  <!-- Espacio para simular scroll -->
+  <div style="height: 400px;"></div>
+
+  <main>
+    <section id="info">
+      <h2 class="subtitulo">Sobre mí</h2>
+      <p>Soy estudiante de desarrollo web aprendiendo HTML, CSS y JavaScript. Esta es mi primera pagina web sencilla.</p>
+
+      <!-- Imagen con enlace a sitio web -->
+      <a href="https://unsplash.com" target="_blank">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Desarrollo Web">
+      </a>
+
+      <button onclick="mostrarMensaje()">Haz clic aquí</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Mi Página Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

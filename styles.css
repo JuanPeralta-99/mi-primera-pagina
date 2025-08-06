@@ -1,0 +1,45 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#titulo-principal {
+  text-align: center;
+  background-color: #005f73;
+  color: white;
+  padding: 20px;
+}
+
+.subtitulo {
+  color: #0a9396;
+  margin-left: 15px;
+}
+
+section {
+  padding: 20px;
+  background-color: white;
+  margin: 20px;
+  border-radius: 8px;
+}
+
+img {
+  display: block;
+  margin: 15px auto;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #94d2bd;
+  color: #1d1d1d;
+}
